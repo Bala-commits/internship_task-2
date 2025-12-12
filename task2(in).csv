@@ -1,0 +1,51 @@
+Order ID,Order Date,Customer Segment,Region,State,Category,Sub-Category,Product,Sales,Quantity,Discount,Profit,Returned
+ORD-1001,1/5/2024,Consumer,North,Delhi,Electronics,Mobile,Samsung A52,18500,1,0.05,2200,No
+ORD-1002,1/7/2024,Corporate,South,Karnataka,Furniture,Chair,Office Chair Pro,7400,2,0.1,-450,No
+ORD-1003,1/9/2024,Home Office,West,Maharashtra,Electronics,Laptop,HP Pavilion 14,56000,1,0.15,4800,No
+ORD-1004,1/12/2024,Consumer,South,Tamil Nadu,Office Supplies,Printer,Canon Pixma G2010,11200,1,0,2400,No
+ORD-1005,1/13/2024,Consumer,East,West Bengal,Furniture,Table,Classic Wooden Table,15900,1,0.2,-1200,Yes
+ORD-1006,1/15/2024,Corporate,North,Delhi,Electronics,Headphones,Boat 550,3200,3,0,900,No
+ORD-1007,1/18/2024,Home Office,West,Gujarat,Office Supplies,Stationery,A4 Paper Pack,650,5,0,130,No
+ORD-1008,1/20/2024,Consumer,South,Telangana,Electronics,Mobile,iPhone 14,79900,1,0.05,8500,No
+ORD-1009,1/21/2024,Corporate,North,Haryana,Furniture,Chair,Ergo Comfort Chair,9200,2,0.15,-600,Yes
+ORD-1010,1/25/2024,Consumer,East,Odisha,Appliances,Kitchen,Prestige Mixer 750W,5400,1,0.1,700,No
+ORD-1011,2/2/2024,Corporate,South,Tamil Nadu,Electronics,Laptop,Dell Inspiron 3511,48500,1,0.2,3000,No
+ORD-1012,2/5/2024,Consumer,West,Rajasthan,Furniture,Sofa,3-Seater Sofa,32500,1,0.18,-2500,Yes
+ORD-1013,2/6/2024,Home Office,North,UP,Office Supplies,Printer,HP LaserJet 1020,9500,1,0.1,1000,No
+ORD-1014,2/9/2024,Consumer,West,Maharashtra,Electronics,Mobile,OnePlus Nord CE3,22900,1,0.05,2600,No
+ORD-1015,2/11/2024,Consumer,East,Bihar,Appliances,Kitchen,Philips Air Fryer,11000,1,0.12,1300,No
+ORD-1016,2/14/2024,Corporate,South,Karnataka,Electronics,Monitor,LG 24-inch Monitor,12400,1,0.1,900,No
+ORD-1017,2/16/2024,Home Office,North,Punjab,Office Supplies,Stationery,Marker Set,450,4,0,80,No
+ORD-1018,2/18/2024,Consumer,North,Delhi,Electronics,Mobile,Realme C55,13900,1,0.08,1200,No
+ORD-1019,2/21/2024,Corporate,West,Gujarat,Furniture,Desk,Executive Desk,18500,1,0.1,-1100,Yes
+ORD-1020,2/24/2024,Consumer,East,Assam,Appliances,Kitchen,Bajaj OTG 20L,7800,1,0,900,No
+ORD-1021,3/1/2024,Home Office,North,Delhi,Electronics,Tablet,Lenovo Tab M10,14500,1,0.15,800,No
+ORD-1022,3/4/2024,Consumer,South,Kerala,Appliances,Kitchen,Butterfly Grinder,6400,1,0.1,600,No
+ORD-1023,3/6/2024,Corporate,East,Odisha,Furniture,Cabinet,Steel Storage Cabinet,15200,1,0.2,-2500,Yes
+ORD-1024,3/7/2024,Consumer,West,Goa,Electronics,Mobile,Oppo Reno 10,32900,1,0.05,4200,No
+ORD-1025,3/10/2024,Consumer,South,Andhra Pradesh,Appliances,Kitchen,Preethi Mixer,5200,1,0,700,No
+ORD-1026,3/12/2024,Home Office,East,West Bengal,Office Supplies,Printer,Epson EcoTank L3250,16500,1,0.1,1200,No
+ORD-1027,3/15/2024,Corporate,West,Maharashtra,Furniture,Chair,Premium Mesh Chair,13500,2,0.1,-800,Yes
+ORD-1028,3/17/2024,Consumer,North,Haryana,Electronics,Laptop,ASUS VivoBook 15,42900,1,0.12,3800,No
+ORD-1029,3/20/2024,Consumer,South,Tamil Nadu,Electronics,Mobile,Redmi Note 13,16900,1,0.05,1600,No
+ORD-1030,3/23/2024,Home Office,West,Gujarat,Office Supplies,Stationery,Notebook Pack,350,3,0,40,No
+ORD-1031,4/1/2024,Consumer,North,Delhi,Electronics,Mobile,Realme Narzo 60,14900,1,0.12,1200,No
+ORD-1032,4/2/2024,Corporate,East,Bihar,Appliances,Home,LG Washing Machine,26500,1,0.1,2400,No
+ORD-1033,4/4/2024,Home Office,South,Karnataka,Furniture,Table,Office Study Table,8700,1,0.18,-700,Yes
+ORD-1034,4/5/2024,Consumer,West,Maharashtra,Electronics,Mobile,Vivo Y27,13900,1,0.05,1500,No
+ORD-1035,4/7/2024,Corporate,East,Assam,Electronics,Printer,HP DeskJet 2331,4200,1,0.15,300,No
+ORD-1036,4/9/2024,Consumer,South,Kerala,Furniture,Chair,Wooden Dining Chair,4900,2,0.2,-500,No
+ORD-1037,4/11/2024,Home Office,North,UP,Appliances,Kitchen,Prestige Kettle,2100,1,0,350,No
+ORD-1038,4/13/2024,Consumer,North,Punjab,Electronics,Mobile,OnePlus 12R,39900,1,0.08,4800,No
+ORD-1039,4/16/2024,Corporate,West,Rajasthan,Furniture,Sofa,Fabric Sofa,31500,1,0.12,-1800,Yes
+ORD-1040,4/20/2024,Consumer,South,Tamil Nadu,Appliances,Home,Bajaj Air Cooler,8900,1,0,900,No
+ORD-1041,5/1/2024,Corporate,North,Delhi,Electronics,Laptop,Lenovo IdeaPad Slim 3,45500,1,0.15,3400,No
+ORD-1042,5/3/2024,Home Office,East,West Bengal,Office Supplies,Stationery,Pen Set,250,5,0,40,No
+ORD-1043,5/5/2024,Consumer,West,Maharashtra,Appliances,Kitchen,Milton Toaster,1800,1,0,200,No
+ORD-1044,5/6/2024,Corporate,South,Karnataka,Furniture,Chair,ErgoPlus Chair,11800,1,0.1,-300,No
+ORD-1045,5/7/2024,Consumer,North,Haryana,Electronics,Mobile,POCO X6 Pro,22900,1,0.12,2600,No
+ORD-1046,5/8/2024,Home Office,East,Odisha,Appliances,Home,Philips Vacuum Cleaner,7600,1,0.1,900,No
+ORD-1047,5/10/2024,Consumer,West,Goa,Electronics,Mobile,Samsung M34,18400,1,0.05,1900,No
+ORD-1048,5/12/2024,Corporate,South,Tamil Nadu,Furniture,Table,Meeting Room Table,24300,1,0.2,-2400,Yes
+ORD-1049,5/14/2024,Consumer,East,Assam,Office Supplies,Printer,Brother DCP-T420W,15800,1,0.1,1800,No
+ORD-1050,5/16/2024,Home Office,North,Punjab,Electronics,Headphones,Noise 500BT,2800,2,0,500,No
